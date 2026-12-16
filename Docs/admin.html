@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REC. Admin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="login"><img class="logo"><h1>Admin</h1><div id="gbtn"></div></main>
+<div id="app" class="admin" hidden>
+<aside>
+  <img class="logo">
+  <select id="sessions" aria-label="Serata"></select>
+  <button id="activate">Attiva serata</button>
+  <button id="close" class="ghost">Termina serata</button>
+  <input id="newname" placeholder="Nome nuova serata" maxlength="60">
+  <button id="create">Crea serata</button>
+  <a class="btn ghost" id="drive" target="_blank">Apri cartella Drive</a>
+  <a class="btn ghost" href="led.html" target="_blank">QR per LED wall</a>
+</aside>
+<section>
+  <h2 id="active"></h2>
+  <p id="counts"></p>
+  <select id="filter" aria-label="Filtro"><option value="">Tutte</option><option>in attesa</option><option>approvata</option><option>rifiutata</option></select>
+  <p id="msg" role="status"></p>
+  <div class="grid" id="grid"></div>
+  <button id="prev" class="ghost">Precedenti</button><button id="next" class="ghost">Successive</button>
+</section>
+</div>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+<script src="https://accounts.google.com/gsi/client" onload="initLogin()"></script>
+</body>
+</html>

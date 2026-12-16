@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REC. Privacy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main style="text-align:left">
+<img class="logo">
+<h1>Informativa privacy</h1>
+<p>Titolare del trattamento: <strong id="t"></strong>. Contatto: <strong id="e"></strong>.</p>
+<p>Trattiamo la fotografia, il nome se lo inserisci, data e ora e un identificativo casuale del dispositivo, per creare l'album della serata e prevenire abusi. La base è il tuo consenso, che puoi revocare.</p>
+<p>Le foto sono archiviate su Google Drive e visibili al personale autorizzato. Vengono rimosse dopo <strong id="g"></strong> giorni.</p>
+<p>Per accesso, cancellazione o opposizione scrivi al contatto indicando serata e orario. Puoi presentare reclamo al Garante per la protezione dei dati personali.</p>
+<p><a href="index.html">Torna alla fotocamera</a></p>
+</main>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script>$("#t").textContent=REC.TITOLARE;$("#e").textContent=REC.EMAIL_PRIVACY;$("#g").textContent=REC.GIORNI</script>
+</body>
+</html>
