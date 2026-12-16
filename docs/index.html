@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REC. Your night</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<img class="logo">
+<p id="msg" role="status">Caricamento…</p>
+<div id="start" hidden>
+  <h1>REC. YOUR NIGHT</h1>
+  <p><strong id="session"></strong></p>
+  <p>Be part of the night. Capture your moment.</p>
+  <input id="name" maxlength="40" placeholder="ENTER YOUR NAME" aria-label="Il tuo nome (facoltativo)">
+  <button id="go">CONTINUE</button>
+  <button id="anon" class="ghost">CONTINUE ANONYMOUSLY</button>
+</div>
+<div id="camera" hidden>
+  <h1>TAKE YOUR PHOTO</h1>
+  <label class="btn">Fotocamera posteriore<input type="file" accept="image/*" capture="environment"></label>
+  <label class="btn">Selfie<input type="file" accept="image/*" capture="user"></label>
+  <label class="btn ghost">Scegli dalla galleria<input type="file" accept="image/*"></label>
+</div>
+<div id="preview" hidden>
+  <img id="shot" class="photo" alt="Anteprima">
+  <p><label><input type="checkbox" id="ok">Ho letto l'<a href="privacy.html" target="_blank">informativa privacy</a>, acconsento al trattamento della foto e ho il permesso delle persone ritratte.</label></p>
+  <button id="send" disabled>UPLOAD TO THE ALBUM</button>
+  <button id="retake" class="ghost">RETAKE</button>
+</div>
+<div id="done" hidden>
+  <h1>YOU'RE IN THE ALBUM.</h1>
+  <p>La tua foto è stata caricata! Buona serata!</p>
+  <button id="again">Scatta un'altra foto</button>
+</div>
+<p><a href="privacy.html">Privacy</a></p>
+</main>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
